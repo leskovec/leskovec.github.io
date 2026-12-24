@@ -1,0 +1,48 @@
+:root {
+  --ink: #172e35;
+  --secondary: #485c60;
+  --link: #105861;
+  --line: #c9d4cd;
+  --paper: #f7f8f2;
+  color: var(--ink);
+  background: var(--paper);
+  font: 112.5%/1.6 "PT Serif", Georgia, serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 76rem; padding: 0 clamp(1.2rem, 5vw, 4.5rem); }
+a { color: var(--link); text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: .14em; }
+a:focus-visible { outline: 3px solid #995727; outline-offset: 4px; }
+.masthead, nav { display: flex; align-items: center; gap: clamp(.85rem, 3vw, 2rem); }
+.masthead { justify-content: space-between; padding: 1.15rem 0; border-bottom: 1px solid var(--ink); }
+.masthead a { display: inline-block; padding: .35rem 0; }
+.name { color: var(--ink); font-size: 1.2rem; text-decoration: none; }
+nav, .reference, figcaption, .read, footer, ul { font-family: system-ui, sans-serif; font-size: .88rem; }
+.reference { color: var(--link); margin: 0 0 1.4rem; letter-spacing: .06em; }
+.lead { display: grid; grid-template-columns: 1fr 1.08fr; align-items: center; gap: clamp(2rem, 5vw, 4.5rem); padding: clamp(2.4rem, 6vw, 5rem) 0; }
+h1, h2 { font-weight: normal; line-height: 1.08; letter-spacing: -.035em; margin: 0; }
+h1 { font-size: clamp(2.05rem, 4vw, 3.8rem); }
+h1 span { display: block; font-size: 1.29em; margin-bottom: .15em; }
+h2 { font-size: clamp(1.8rem, 3vw, 2.7rem); }
+p { margin: 0 0 1rem; }
+.intro { font-size: 1.18rem; line-height: 1.5; margin-top: 1.2rem; }
+.read { display: inline-block; font-weight: 650; padding: .55rem 0; }
+figure { margin: 0; }
+img { width: 100%; height: auto; display: block; }
+.surface, .plots { background: white; border: 1px solid var(--line); }
+.surface img { padding: .8rem 1rem 0; }
+figcaption { line-height: 1.55; color: var(--secondary); border-top: 1px solid var(--line); padding: .9rem 1.15rem; }
+figcaption b { color: var(--ink); }
+.section-head { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem; padding: 2.4rem 0 1.4rem; border-top: 1px solid var(--line); }
+.plot-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; padding: 1.2rem; }
+.plots { margin-bottom: 2.5rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: .5rem; }
+footer { border-top: 1px solid var(--ink); padding: 1.2rem 0 2.2rem; }
+@media (max-width: 48rem) {
+  .lead, .section-head { grid-template-columns: 1fr; gap: 1rem; }
+  .lead { padding-bottom: 1.5rem; }
+  .plot-grid { grid-template-columns: 1fr; padding: .6rem; }
+  .masthead { flex-wrap: wrap; gap: .25rem .7rem; }
+  nav { gap: .85rem; }
+}
